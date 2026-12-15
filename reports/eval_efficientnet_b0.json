@@ -1,0 +1,550 @@
+{
+  "model_name": "efficientnet_b0",
+  "checkpoint_path": "./models\\efficientnet_b0_indian_birds.pth",
+  "img_size": 224,
+  "best_epoch": 10,
+  "num_classes": 33,
+  "classes": [
+    "Amur Falcon",
+    "Asian Koel",
+    "Bar-headed Goose",
+    "Black Drongo",
+    "Black-tailed Godwit",
+    "Bluethroat",
+    "Brahminy Kite",
+    "Cattle Egret",
+    "Common Myna",
+    "Common Teal",
+    "Coppersmith Barbet",
+    "Demoiselle Crane",
+    "Greater Coucal",
+    "Greater Flamingo",
+    "House Sparrow",
+    "Indian Grey Hornbill",
+    "Indian Peafowl",
+    "Indian Robin",
+    "Indian Roller",
+    "Jungle Babbler",
+    "Northern Shoveler",
+    "Osprey",
+    "Peregrine Falcon",
+    "Purple Sunbird",
+    "Red-vented Bulbul",
+    "Rose-ringed Parakeet",
+    "Rosy Starling",
+    "Ruff",
+    "Shikra",
+    "Siberian Stonechat",
+    "Spotted Dove",
+    "White-throated Kingfisher",
+    "Yellow Wagtail"
+  ],
+  "split_sizes": {
+    "train": 846,
+    "val": 173,
+    "test": 173
+  },
+  "calibration": {
+    "fitted_temperature": 0.8236,
+    "recommended_threshold": 0.5,
+    "val_ece_before": 0.1084,
+    "val_ece_after": 0.0766,
+    "test_ece_before": 0.1084,
+    "test_ece_after": 0.0751,
+    "test_brier_before": 0.513,
+    "test_brier_after": 0.5019,
+    "test_mean_conf_correct": 0.7243,
+    "test_mean_conf_incorrect": 0.418,
+    "val_threshold_sweep": [
+      {
+        "threshold": 0.25,
+        "accepted_count": 159,
+        "coverage": 0.9191,
+        "selective_accuracy": 0.6918
+      },
+      {
+        "threshold": 0.3,
+        "accepted_count": 146,
+        "coverage": 0.8439,
+        "selective_accuracy": 0.7329
+      },
+      {
+        "threshold": 0.35,
+        "accepted_count": 142,
+        "coverage": 0.8208,
+        "selective_accuracy": 0.7465
+      },
+      {
+        "threshold": 0.4,
+        "accepted_count": 129,
+        "coverage": 0.7457,
+        "selective_accuracy": 0.7907
+      },
+      {
+        "threshold": 0.45,
+        "accepted_count": 120,
+        "coverage": 0.6936,
+        "selective_accuracy": 0.8167
+      },
+      {
+        "threshold": 0.5,
+        "accepted_count": 111,
+        "coverage": 0.6416,
+        "selective_accuracy": 0.8559
+      },
+      {
+        "threshold": 0.55,
+        "accepted_count": 102,
+        "coverage": 0.5896,
+        "selective_accuracy": 0.8824
+      },
+      {
+        "threshold": 0.6,
+        "accepted_count": 88,
+        "coverage": 0.5087,
+        "selective_accuracy": 0.9205
+      },
+      {
+        "threshold": 0.65,
+        "accepted_count": 86,
+        "coverage": 0.4971,
+        "selective_accuracy": 0.9186
+      },
+      {
+        "threshold": 0.7,
+        "accepted_count": 81,
+        "coverage": 0.4682,
+        "selective_accuracy": 0.9383
+      },
+      {
+        "threshold": 0.75,
+        "accepted_count": 74,
+        "coverage": 0.4277,
+        "selective_accuracy": 0.9324
+      },
+      {
+        "threshold": 0.8,
+        "accepted_count": 67,
+        "coverage": 0.3873,
+        "selective_accuracy": 0.9403
+      }
+    ]
+  },
+  "validation_metrics": {
+    "loss": 1.3056,
+    "top1_accuracy": 66.47,
+    "top3_accuracy": 80.35,
+    "f1_macro": 0.668,
+    "f1_weighted": 0.6564
+  },
+  "test_metrics": {
+    "loss": 1.3632,
+    "top1_accuracy": 63.01,
+    "top3_accuracy": 81.5,
+    "top5_accuracy": 86.71,
+    "precision_macro": 0.6654,
+    "recall_macro": 0.626,
+    "f1_macro": 0.6141,
+    "precision_weighted": 0.6665,
+    "recall_weighted": 0.6301,
+    "f1_weighted": 0.6165,
+    "selective_coverage_at_threshold": 0.6243,
+    "selective_accuracy_at_threshold": 78.7
+  },
+  "top_confused_pairs": [
+    {
+      "true_species": "Common Teal",
+      "predicted_species": "Northern Shoveler",
+      "count": 3
+    },
+    {
+      "true_species": "Bar-headed Goose",
+      "predicted_species": "Demoiselle Crane",
+      "count": 2
+    },
+    {
+      "true_species": "Purple Sunbird",
+      "predicted_species": "Yellow Wagtail",
+      "count": 2
+    },
+    {
+      "true_species": "Ruff",
+      "predicted_species": "Black-tailed Godwit",
+      "count": 2
+    },
+    {
+      "true_species": "Siberian Stonechat",
+      "predicted_species": "Bluethroat",
+      "count": 2
+    },
+    {
+      "true_species": "Amur Falcon",
+      "predicted_species": "Black Drongo",
+      "count": 1
+    },
+    {
+      "true_species": "Bar-headed Goose",
+      "predicted_species": "Northern Shoveler",
+      "count": 1
+    },
+    {
+      "true_species": "Black Drongo",
+      "predicted_species": "Asian Koel",
+      "count": 1
+    },
+    {
+      "true_species": "Black Drongo",
+      "predicted_species": "Indian Robin",
+      "count": 1
+    },
+    {
+      "true_species": "Black Drongo",
+      "predicted_species": "Purple Sunbird",
+      "count": 1
+    },
+    {
+      "true_species": "Black Drongo",
+      "predicted_species": "Red-vented Bulbul",
+      "count": 1
+    },
+    {
+      "true_species": "Black-tailed Godwit",
+      "predicted_species": "Bar-headed Goose",
+      "count": 1
+    },
+    {
+      "true_species": "Bluethroat",
+      "predicted_species": "Siberian Stonechat",
+      "count": 1
+    },
+    {
+      "true_species": "Brahminy Kite",
+      "predicted_species": "Amur Falcon",
+      "count": 1
+    },
+    {
+      "true_species": "Brahminy Kite",
+      "predicted_species": "Common Teal",
+      "count": 1
+    }
+  ],
+  "per_class_report": {
+    "Amur Falcon": {
+      "precision": 0.6667,
+      "recall": 0.8571,
+      "f1_score": 0.75,
+      "support": 7
+    },
+    "Asian Koel": {
+      "precision": 0.5385,
+      "recall": 1.0,
+      "f1_score": 0.7,
+      "support": 7
+    },
+    "Bar-headed Goose": {
+      "precision": 0.8,
+      "recall": 0.5714,
+      "f1_score": 0.6667,
+      "support": 7
+    },
+    "Black Drongo": {
+      "precision": 0.75,
+      "recall": 0.4286,
+      "f1_score": 0.5455,
+      "support": 7
+    },
+    "Black-tailed Godwit": {
+      "precision": 0.6667,
+      "recall": 0.8,
+      "f1_score": 0.7273,
+      "support": 5
+    },
+    "Bluethroat": {
+      "precision": 0.5714,
+      "recall": 0.8,
+      "f1_score": 0.6667,
+      "support": 5
+    },
+    "Brahminy Kite": {
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5455,
+      "support": 5
+    },
+    "Cattle Egret": {
+      "precision": 0.7143,
+      "recall": 1.0,
+      "f1_score": 0.8333,
+      "support": 5
+    },
+    "Common Myna": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1_score": 0.3333,
+      "support": 5
+    },
+    "Common Teal": {
+      "precision": 0.25,
+      "recall": 0.2,
+      "f1_score": 0.2222,
+      "support": 5
+    },
+    "Coppersmith Barbet": {
+      "precision": 0.6667,
+      "recall": 0.4,
+      "f1_score": 0.5,
+      "support": 5
+    },
+    "Demoiselle Crane": {
+      "precision": 0.5,
+      "recall": 0.8,
+      "f1_score": 0.6154,
+      "support": 5
+    },
+    "Greater Coucal": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1_score": 0.75,
+      "support": 5
+    },
+    "Greater Flamingo": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1_score": 0.75,
+      "support": 5
+    },
+    "House Sparrow": {
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1_score": 0.4,
+      "support": 5
+    },
+    "Indian Grey Hornbill": {
+      "precision": 0.5714,
+      "recall": 0.8,
+      "f1_score": 0.6667,
+      "support": 5
+    },
+    "Indian Peafowl": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1_score": 0.6,
+      "support": 5
+    },
+    "Indian Robin": {
+      "precision": 0.6667,
+      "recall": 0.8,
+      "f1_score": 0.7273,
+      "support": 5
+    },
+    "Indian Roller": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1_score": 0.6,
+      "support": 5
+    },
+    "Jungle Babbler": {
+      "precision": 0.6667,
+      "recall": 0.4,
+      "f1_score": 0.5,
+      "support": 5
+    },
+    "Northern Shoveler": {
+      "precision": 0.5556,
+      "recall": 1.0,
+      "f1_score": 0.7143,
+      "support": 5
+    },
+    "Osprey": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 5
+    },
+    "Peregrine Falcon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 5
+    },
+    "Purple Sunbird": {
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1_score": 0.4,
+      "support": 5
+    },
+    "Red-vented Bulbul": {
+      "precision": 0.2,
+      "recall": 0.2,
+      "f1_score": 0.2,
+      "support": 5
+    },
+    "Rose-ringed Parakeet": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1_score": 0.8,
+      "support": 5
+    },
+    "Rosy Starling": {
+      "precision": 0.6667,
+      "recall": 0.4,
+      "f1_score": 0.5,
+      "support": 5
+    },
+    "Ruff": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1_score": 0.6667,
+      "support": 5
+    },
+    "Shikra": {
+      "precision": 0.3333,
+      "recall": 0.2,
+      "f1_score": 0.25,
+      "support": 5
+    },
+    "Siberian Stonechat": {
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5455,
+      "support": 5
+    },
+    "Spotted Dove": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1_score": 0.75,
+      "support": 5
+    },
+    "White-throated Kingfisher": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1_score": 0.5714,
+      "support": 5
+    },
+    "Yellow Wagtail": {
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1_score": 0.7692,
+      "support": 5
+    }
+  },
+  "training_history": [
+    {
+      "stage": 1,
+      "train_loss": 3.233642265869934,
+      "train_acc": 17.02127659574468,
+      "val_loss": 2.6864,
+      "val_acc": 43.93,
+      "val_f1": 0.4203
+    },
+    {
+      "stage": 1,
+      "train_loss": 2.4512433893009846,
+      "train_acc": 48.3451536643026,
+      "val_loss": 2.2941,
+      "val_acc": 50.29,
+      "val_f1": 0.487
+    },
+    {
+      "stage": 1,
+      "train_loss": 2.0696300163900316,
+      "train_acc": 58.51063829787234,
+      "val_loss": 2.1365,
+      "val_acc": 49.13,
+      "val_f1": 0.4796
+    },
+    {
+      "stage": 1,
+      "train_loss": 1.8694969322664519,
+      "train_acc": 64.30260047281324,
+      "val_loss": 2.0554,
+      "val_acc": 51.45,
+      "val_f1": 0.5013
+    },
+    {
+      "stage": 1,
+      "train_loss": 1.7747150766652244,
+      "train_acc": 67.37588652482269,
+      "val_loss": 2.0363,
+      "val_acc": 52.6,
+      "val_f1": 0.5174
+    },
+    {
+      "stage": 2,
+      "train_loss": 1.6369361319440476,
+      "train_acc": 64.30260047281324,
+      "val_loss": 1.4967,
+      "val_acc": 60.12,
+      "val_f1": 0.5998
+    },
+    {
+      "stage": 2,
+      "train_loss": 1.1687148259886613,
+      "train_acc": 79.3144208037825,
+      "val_loss": 1.4312,
+      "val_acc": 61.27,
+      "val_f1": 0.6041
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.8928352946648924,
+      "train_acc": 88.17966903073287,
+      "val_loss": 1.3,
+      "val_acc": 65.9,
+      "val_f1": 0.6579
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.7430031027636066,
+      "train_acc": 93.73522458628841,
+      "val_loss": 1.3266,
+      "val_acc": 64.16,
+      "val_f1": 0.6409
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.6500032026998822,
+      "train_acc": 95.50827423167848,
+      "val_loss": 1.3056,
+      "val_acc": 66.47,
+      "val_f1": 0.668
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.593235606983762,
+      "train_acc": 97.75413711583924,
+      "val_loss": 1.3071,
+      "val_acc": 63.58,
+      "val_f1": 0.6346
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.5671445399029599,
+      "train_acc": 98.10874704491725,
+      "val_loss": 1.2984,
+      "val_acc": 65.9,
+      "val_f1": 0.6564
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.5264448196611787,
+      "train_acc": 98.81796690307328,
+      "val_loss": 1.301,
+      "val_acc": 64.74,
+      "val_f1": 0.6451
+    },
+    {
+      "stage": 2,
+      "train_loss": 0.5270203731020573,
+      "train_acc": 98.69976359338062,
+      "val_loss": 1.2569,
+      "val_acc": 65.9,
+      "val_f1": 0.6572
+    }
+  ],
+  "artifacts": {
+    "curves_plot": "./reports\\curves_efficientnet_b0.png",
+    "confusion_matrix_plot": "./reports\\confusion_matrix_efficientnet_b0.png",
+    "calibration_plot": "./reports\\calibration_efficientnet_b0.png"
+  }
+}

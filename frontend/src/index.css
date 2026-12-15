@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FAF7F0;
+    color: #1F2924;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Crisp frosted-glass surface layer so live canvas animations softly shine through cards */
+.bv-main div.bg-white:not(.fixed *):not(.fixed),
+.bv-main section.bg-white:not(.fixed *):not(.fixed),
+.bv-main article.bg-white:not(.fixed *):not(.fixed) {
+  background-color: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.bv-main [class*="bg-[#FAF7F0]"]:not(.fixed *) {
+  background-color: rgba(250, 247, 240, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.bv-main [class*="bg-[#133E2B]"]:not(.fixed *) {
+  background-color: rgba(19, 62, 43, 0.90);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Smooth glassmorphism card hover glow + responsive button micro-interactions */
+.bv-glass-hover {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms ease;
+}
+
+.bv-glass-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(82, 183, 136, 0.65);
+  box-shadow: 0 16px 36px -12px rgba(19, 62, 43, 0.18), 0 0 0 1px rgba(149, 213, 178, 0.35);
+}
+
+.bv-btn-interactive {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.bv-btn-interactive:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px rgba(19, 62, 43, 0.22);
+}
+
+.bv-btn-interactive:active {
+  transform: scale(0.97);
+}
+
+@keyframes bvShimmerSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.bv-shimmer-bar {
+  animation: bvShimmerSlide 1.35s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bv-glass-hover,
+  .bv-btn-interactive {
+    transition: none;
+  }
+  .bv-glass-hover:hover,
+  .bv-btn-interactive:hover,
+  .bv-btn-interactive:active {
+    transform: none;
+  }
+  .bv-shimmer-bar {
+    animation: none;
+  }
+}

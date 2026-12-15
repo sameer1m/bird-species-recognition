@@ -1,0 +1,116 @@
+{
+  "catalog_size": 2502,
+  "bioclip_calibration": {
+    "fitted_temperature": 1.5756,
+    "recommended_threshold": 0.45,
+    "val_ece_before": 0.1686,
+    "val_ece_after": 0.1244,
+    "val_top1": 40.46,
+    "val_top3": 56.65,
+    "val_threshold_sweep": [
+      {
+        "threshold": 0.25,
+        "accepted_count": 145,
+        "coverage": 0.8382,
+        "selective_accuracy": 0.469
+      },
+      {
+        "threshold": 0.3,
+        "accepted_count": 132,
+        "coverage": 0.763,
+        "selective_accuracy": 0.5152
+      },
+      {
+        "threshold": 0.35,
+        "accepted_count": 120,
+        "coverage": 0.6936,
+        "selective_accuracy": 0.5667
+      },
+      {
+        "threshold": 0.4,
+        "accepted_count": 110,
+        "coverage": 0.6358,
+        "selective_accuracy": 0.5909
+      },
+      {
+        "threshold": 0.45,
+        "accepted_count": 103,
+        "coverage": 0.5954,
+        "selective_accuracy": 0.6311
+      },
+      {
+        "threshold": 0.5,
+        "accepted_count": 92,
+        "coverage": 0.5318,
+        "selective_accuracy": 0.6848
+      },
+      {
+        "threshold": 0.55,
+        "accepted_count": 86,
+        "coverage": 0.4971,
+        "selective_accuracy": 0.7209
+      },
+      {
+        "threshold": 0.6,
+        "accepted_count": 79,
+        "coverage": 0.4566,
+        "selective_accuracy": 0.7468
+      },
+      {
+        "threshold": 0.65,
+        "accepted_count": 71,
+        "coverage": 0.4104,
+        "selective_accuracy": 0.7746
+      },
+      {
+        "threshold": 0.7,
+        "accepted_count": 62,
+        "coverage": 0.3584,
+        "selective_accuracy": 0.7581
+      },
+      {
+        "threshold": 0.75,
+        "accepted_count": 52,
+        "coverage": 0.3006,
+        "selective_accuracy": 0.7885
+      },
+      {
+        "threshold": 0.8,
+        "accepted_count": 47,
+        "coverage": 0.2717,
+        "selective_accuracy": 0.8298
+      }
+    ]
+  },
+  "indian_test_comparison": {
+    "num_images": 173,
+    "bioclip_2500_way": {
+      "top1": 46.24,
+      "top3": 61.27,
+      "top5": 66.47
+    },
+    "bioclip_ece_before": 0.104,
+    "bioclip_ece_after": 0.1327,
+    "hybrid_router": {
+      "total": 173,
+      "top1": 57.8,
+      "top3": 71.1
+    }
+  },
+  "global_test_comparison": {
+    "num_images": 174,
+    "num_species": 29,
+    "bioclip_2500_way": {
+      "top1": 65.52,
+      "top3": 74.71,
+      "top5": 77.01
+    },
+    "bioclip_ece_before": 0.0448,
+    "bioclip_ece_after": 0.1522,
+    "hybrid_router": {
+      "total": 174,
+      "top1": 60.92,
+      "top3": 73.56
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Core Web Backend & API
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.12
+streamlit>=1.30.0
+
+# Deep Learning Framework (PyTorch CPU / GPU)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Scientific, Calibration & Image Processing
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=9.5.0
+opencv-python-headless>=4.10.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Visualizations & PDF Reports
+plotly>=5.15.0
+matplotlib>=3.7.0
+reportlab>=4.0.0
+
+# Pretrained Model, Global BioCLIP & Checkpoint Loading
+transformers>=4.30.0
+safetensors>=0.4.0
+open-clip-torch>=2.29.0
+
+# API Testing
+httpx>=0.27.0

@@ -1,0 +1,48 @@
+{
+  "model_name": "efficientnet_b2",
+  "checkpoint_path": "./models\\efficientnet_b2_indian_birds.pth",
+  "img_size": 260,
+  "temperature": 0.7039,
+  "recommended_threshold": 0.5,
+  "validation_metrics": {
+    "loss": 1.1621,
+    "top1_accuracy": 73.99,
+    "top3_accuracy": 86.71,
+    "f1_macro": 0.7472,
+    "f1_weighted": 0.7418
+  },
+  "test_metrics": {
+    "loss": 1.3088,
+    "top1_accuracy": 63.58,
+    "top3_accuracy": 84.39,
+    "top5_accuracy": 90.75,
+    "precision_macro": 0.6683,
+    "recall_macro": 0.6338,
+    "f1_macro": 0.6276,
+    "precision_weighted": 0.6731,
+    "recall_weighted": 0.6358,
+    "f1_weighted": 0.6289,
+    "selective_coverage_at_threshold": 0.6532,
+    "selective_accuracy_at_threshold": 81.42
+  },
+  "benchmark_comparison": [
+    {
+      "model_name": "efficientnet_b0",
+      "val_top1": 66.47,
+      "val_f1_macro": 0.668,
+      "test_top1": 63.01,
+      "test_top3": 81.5,
+      "test_f1_macro": 0.6141,
+      "test_ece_after": 0.0751
+    },
+    {
+      "model_name": "efficientnet_b2",
+      "val_top1": 73.99,
+      "val_f1_macro": 0.7472,
+      "test_top1": 63.58,
+      "test_top3": 84.39,
+      "test_f1_macro": 0.6276,
+      "test_ece_after": 0.0547
+    }
+  ]
+}

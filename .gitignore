@@ -1,0 +1,31 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend dependencies (frontend/dist is kept so FastAPI runs out-of-the-box)
+frontend/node_modules/
+
+# Runtime SQLite history, cached thumbnails & logs
+data/analysis_history.db
+data/analysis_history.db-wal
+data/analysis_history.db-shm
+data/thumbnails/
+*.log
+
+# Large raw/split training & test image caches (provenance recorded in CSV manifests)
+data/indian_birds_raw/
+data/indian_birds_splits/
+data/global_birds_test/
+
+# Local backups & OS/editor artifacts
+backups/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
